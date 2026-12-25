@@ -2,8 +2,10 @@
 
 用电脑上已有的 AI Agent 审查原理图，生成逻辑框图和电源框图，点击审查发现即可定位到图纸中的器件和网络。
 
-**[下载 VoltSift 1.0.38 · Windows x64 安装包](https://github.com/yangzhaoxu411/VoltSift/releases/download/v1.0.38/VoltSift-1.0.38-Windows-x64-Setup.exe)**
+**[下载 VoltSift 1.0.39 · Windows x64 安装包](https://github.com/yangzhaoxu411/VoltSift/releases/download/v1.0.39/VoltSift-1.0.39-Windows-x64-Setup.exe)**
 
 首次使用时运行安装包，按向导选择安装目录。打开 VoltSift 后，导入嘉立创 EDA 或 OrCAD 工程，选择本机 Agent 即可开始审查。
 
 已安装的用户可在左下角菜单中选择「检查更新」。[查看版本记录](https://github.com/yangzhaoxu411/VoltSift/releases)
+
+<!-- voltsift-stable eyJmaWxlbmFtZSI6IlZvbHRTaWZ0LTEuMC4zOS1XaW5kb3dzLXg2NC1TZXR1cC5leGUiLCJmb3JtYXQiOiJ2b2x0c2lmdC13aW5kb3dzLXg2NC1zZXR1cC12MSIsIm5vdGVzIjoi5qGM6Z2i56iL5bqP44CB5ZCv5Yqo5YWl5Y+j5ZKM5bel56iL5a+85Ye657uf5LiA5L2/55SoIFZvbHRTaWZ077yM5rK/55So5bey5pyJ5Lya6K+d44CB5qCH5rOo5ZKM5YGP5aW96K6+572u44CCXG7mlrDniYjlj6/ku44gV2luZG93cyDlronoo4XljIXlh4blpIfmm7TmlrDvvIzmoKHpqoznrb7lkI3lkozlhajpg6jmlofku7blkI7vvIzph43lkK/liIfmjaLniYjmnKzjgIIiLCJzaGEyNTYiOiJkYjBlYWE3NWM4YTVmMTU2MDE4MWZjNjkzNjVlMThkNzY1OTEzMjIwMTVjMDkzMGUyMmMyNDhjMWYwYjY5ZDZkIiwic2lnbmF0dXJlIjoiVTBEcVh5UXI1d3pDdlY5V2hKU2VSVVgzb2RlMkJpT1lTYms0ZlU4Smp5TXhOVCsrdG1NS2VzRm5TdzNZbVkzS1lYWC9HOFE1RlZ5bloxbGNGQnFkR2c9PSIsInNpemUiOjc5NTc3MTI3LCJ0cmVlIjoiYzE0OGM1YmM5YTIyNGI1NWVmZWEzYjJkMDNjMjZmYzRiMDA1MmZmNjExNGIyMTY2YjZjMGVmYjg5Zjk4YTBlNSIsInZlcnNpb24iOiIxLjAuMzkifQ== -->
