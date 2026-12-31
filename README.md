@@ -1,6 +1,6 @@
 ![VoltSift · AI 原理图审查工作台，点击审查发现定位原图中的器件](assets/voltsift.png)
 
-**[下载 VoltSift 1.0.43 · Windows x64 安装包](https://github.com/yangzhaoxu411/VoltSift/releases/download/v1.0.43/VoltSift-1.0.43-Windows-x64-Setup.exe)**　·　[查看版本记录](https://github.com/yangzhaoxu411/VoltSift/releases)
+**[下载 VoltSift 1.0.44 · Windows x64 安装包](https://github.com/yangzhaoxu411/VoltSift/releases/download/v1.0.44/VoltSift-1.0.44-Windows-x64-Setup.exe)**　·　[查看版本记录](https://github.com/yangzhaoxu411/VoltSift/releases)
 
 **把嘉立创 EDA 或 OrCAD 工程交给电脑上已有的 AI Agent。** 在 VoltSift 里，你可以从一条审查发现跳到原图上的器件，沿着网络核对接法，改完再复查。
 
@@ -107,4 +107,4 @@ VoltSift 内置多组专业 Skill，为 Agent 提供工程资料核对、功能�
 
 请选择文件名以 `Windows-x64-Setup.exe` 结尾的安装包。更新清单和更新压缩包供客户端升级使用。GitHub 自动生成的 Source code 归档对应这个公开发布仓库，VoltSift 应用源码由私有仓库管理。
 
-<!-- voltsift-stable eyJmaWxlbmFtZSI6IlZvbHRTaWZ0LTEuMC40My1XaW5kb3dzLXg2NC1TZXR1cC5leGUiLCJmb3JtYXQiOiJ2b2x0c2lmdC13aW5kb3dzLXg2NC1zZXR1cC12MSIsIm5vdGVzIjoi5ZiJ56uL5Yib5Zyo57q/5bel56iL6buY6K6k5LuO5rqQ5paH5Lu25b+r6YCf57uY5Zu+77yM5Y+v6YCJ5Y6f54mIIFBERuOAguS/ruWkjeWvvOWHuui2heaXtuWQjuWvvOWFpeS4reaWreeahOmXrumimO+8jOWvvOWFpeaXtuaYvuekuuW9k+WJjeatpemqpOOAguWFvOWuueWQjOS4gOe9kee7nOS4iuacieWkmuS4quinpueCueeahOWQjOWPt+W8leiEmu+8jOS/neeVmeWQhOinpueCueS9jee9ruOAgiIsInNoYTI1NiI6IjQ4N2ZlYzI4M2NmNzE3ODMwZjVjMjU5OThmMTgxYjgyZDBjMjUxNjNkOTZmM2Q0ZDUxNTBlMzAyMDQxZTk5ZjgiLCJzaWduYXR1cmUiOiJ3R05WVzI3K3RySTVJc0g5QnRvRDUzYUltT3hXVVhSWEJ0RENCdzFVdVlMWDNpMnhzUTBoNlgyS0xiWm8zZytQNUtyVDZiOHRiVHZwWnBrNGJRNktzUT09Iiwic2l6ZSI6Nzk2MjQxNjgsInRyZWUiOiJjMjM1ZmRiYmI1OGI0ZjM0YWNhMzEyMzhmYjExZjk3ZGM3MjVlMzExM2RmODExYjQwYjhjOGFjZTQwNzMzNDQ4IiwidmVyc2lvbiI6IjEuMC40MyJ9 -->
+<!-- voltsift-stable eyJmaWxlbmFtZSI6IlZvbHRTaWZ0LTEuMC40NC1XaW5kb3dzLXg2NC1TZXR1cC5leGUiLCJmb3JtYXQiOiJ2b2x0c2lmdC13aW5kb3dzLXg2NC1zZXR1cC12MSIsIm5vdGVzIjoi5L+u5aSN5ZiJ56uL5Yib5Zyo57q/5bel56iL5ZKMIGVwcm8yIOW/q+mAn+e7mOWbvuaXtumDqOWIhueUtea6kOespuWPt+e8uuWwkee9kee7nOWQjeensOeahOmXrumimOOAguW3suWvvOWFpeeahOW3peeoi+ivt+eCueWHu+OAjOabtOaWsOWOn+eQhuWbvuOAjemHjeaWsOe7mOWItuOAgiIsInNoYTI1NiI6Ijc5MmM3NDNkMzE4YThlZjAzYjQ0M2Y1M2IwMTk0ZGFiMGZlNDAxMWE2MmMyMmI5NWQwOTZmYmQxYzdkNWE3ZGEiLCJzaWduYXR1cmUiOiJOS29RdDFzaXZORC9oajFNZnlOekZJT1pGVGdJbURUSFZZSVJMQnpTVlBML3NMY1UzZmFrN1ZwaEVQa2tOdkxwYmd1OVA1S1hGTUFhZHl1dUtLbTVwZz09Iiwic2l6ZSI6Nzk2MjU0NjQsInRyZWUiOiJmOTU2NmViMWFjYTk5OTU5NmEyNmIwYmE1ZTJjNjVjOWFlMWM5YWRlYzU2ZWY1ZTg2NTRiNzgzYTE2OTE4OTY5IiwidmVyc2lvbiI6IjEuMC40NCJ9 -->
