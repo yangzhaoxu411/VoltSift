@@ -1,6 +1,6 @@
 ![VoltSift · AI 原理图审查工作台，点击审查发现定位原图中的器件](assets/voltsift.png)
 
-**[下载 VoltSift 1.0.42 · Windows x64 安装包](https://github.com/yangzhaoxu411/VoltSift/releases/download/v1.0.42/VoltSift-1.0.42-Windows-x64-Setup.exe)**　·　[查看版本记录](https://github.com/yangzhaoxu411/VoltSift/releases)
+**[下载 VoltSift 1.0.43 · Windows x64 安装包](https://github.com/yangzhaoxu411/VoltSift/releases/download/v1.0.43/VoltSift-1.0.43-Windows-x64-Setup.exe)**　·　[查看版本记录](https://github.com/yangzhaoxu411/VoltSift/releases)
 
 **把嘉立创 EDA 或 OrCAD 工程交给电脑上已有的 AI Agent。** 在 VoltSift 里，你可以从一条审查发现跳到原图上的器件，沿着网络核对接法，改完再复查。
 
@@ -107,4 +107,4 @@ VoltSift 内置多组专业 Skill，为 Agent 提供工程资料核对、功能�
 
 请选择文件名以 `Windows-x64-Setup.exe` 结尾的安装包。更新清单和更新压缩包供客户端升级使用。GitHub 自动生成的 Source code 归档对应这个公开发布仓库，VoltSift 应用源码由私有仓库管理。
 
-<!-- voltsift-stable eyJmaWxlbmFtZSI6IlZvbHRTaWZ0LTEuMC40Mi1XaW5kb3dzLXg2NC1TZXR1cC5leGUiLCJmb3JtYXQiOiJ2b2x0c2lmdC13aW5kb3dzLXg2NC1zZXR1cC12MSIsIm5vdGVzIjoi5LyY5YyW6YC76L6R5qGG5Zu+5ZKM55S15rqQ5qGG5Zu+55qE5YiG5bGC5biD5bGA44CB6L+e57q/5ZKM5paH5a2X5pi+56S644CC5o+Q5Lqk5YmN5qOA5p+l5qih5Z2X6YeN5Y+g5LiO6L+e57q/56m/5qGG77yM5Y+N6aaI57uZIEFJIOS/ruato+OAguS/ruWkjSBXaW5kb3dzIOeql+WPo+WPs+S4iuinkumHjeWkjeaYvuekuuezu+e7n+aMiemSrueahOmXrumimOOAguacgOWwj+WMluWSjOaBouWkjeaXtuS/neaMgeWOn+eQhuWbvuS4juiBiuWkqeWMuueahOaYvuekuuWwuuWvuOOAgiIsInNoYTI1NiI6IjcxNjZiZDk0YTBjMzQyZjYxNmE0NTYwZDJhY2JkYTZiMzJjOTFmNGFhY2RmMzdlMmJjOWYyYmQ0ZWQ0MzkxYTkiLCJzaWduYXR1cmUiOiJTais1NUQ3L2lpb3lTYkRISVprVnowRWRBTXhXcE4vQ2FuNWhza05hSUNNM1hkLzFOTzdwN1JYcFdPUTlqdHY3Mi94NmlDUTVUTU1ERjB0S2JhYVBYdz09Iiwic2l6ZSI6Nzk2MjIzOTQsInRyZWUiOiJkN2Y4YjE5YmQ2Yjg5ZmIwMDc0OTc1YzE3N2I2OTY3OGY5ZTNkNzQxZDUxNDRhMjYzMGNmMjgwNDk0MWUwMjI4IiwidmVyc2lvbiI6IjEuMC40MiJ9 -->
+<!-- voltsift-stable eyJmaWxlbmFtZSI6IlZvbHRTaWZ0LTEuMC40My1XaW5kb3dzLXg2NC1TZXR1cC5leGUiLCJmb3JtYXQiOiJ2b2x0c2lmdC13aW5kb3dzLXg2NC1zZXR1cC12MSIsIm5vdGVzIjoi5ZiJ56uL5Yib5Zyo57q/5bel56iL6buY6K6k5LuO5rqQ5paH5Lu25b+r6YCf57uY5Zu+77yM5Y+v6YCJ5Y6f54mIIFBERuOAguS/ruWkjeWvvOWHuui2heaXtuWQjuWvvOWFpeS4reaWreeahOmXrumimO+8jOWvvOWFpeaXtuaYvuekuuW9k+WJjeatpemqpOOAguWFvOWuueWQjOS4gOe9kee7nOS4iuacieWkmuS4quinpueCueeahOWQjOWPt+W8leiEmu+8jOS/neeVmeWQhOinpueCueS9jee9ruOAgiIsInNoYTI1NiI6IjQ4N2ZlYzI4M2NmNzE3ODMwZjVjMjU5OThmMTgxYjgyZDBjMjUxNjNkOTZmM2Q0ZDUxNTBlMzAyMDQxZTk5ZjgiLCJzaWduYXR1cmUiOiJ3R05WVzI3K3RySTVJc0g5QnRvRDUzYUltT3hXVVhSWEJ0RENCdzFVdVlMWDNpMnhzUTBoNlgyS0xiWm8zZytQNUtyVDZiOHRiVHZwWnBrNGJRNktzUT09Iiwic2l6ZSI6Nzk2MjQxNjgsInRyZWUiOiJjMjM1ZmRiYmI1OGI0ZjM0YWNhMzEyMzhmYjExZjk3ZGM3MjVlMzExM2RmODExYjQwYjhjOGFjZTQwNzMzNDQ4IiwidmVyc2lvbiI6IjEuMC40MyJ9 -->
